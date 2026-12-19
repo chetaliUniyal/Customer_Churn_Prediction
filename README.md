@@ -44,7 +44,7 @@ Run the application:
 ```bash
 streamlit run app.py
 ```
-
+commit update 
 ## Project Type
 MCA Academic Minor Project
 
