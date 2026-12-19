@@ -1,4 +1,4 @@
-Streamlit==1.68.0
+Streamlit
 pandas
 scikit-learn 
-joblib==1.5.3
+joblib
